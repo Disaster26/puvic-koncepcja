@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Doczyszczanie posadzek i basenów, maszyny czyszczące, vending - PUViC Otmice</title>
+<meta name="description" content="PUViC z Otmic: doczyszczanie posadzek w basenach, szatniach i natryskach, maszyny czyszczące, profesjonalne środki chemiczne i automaty vendingowe. Bezpłatna wizyta na obiekcie: 535 883 000.">
+<link rel="preload" href="fonts/jost-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-960.webp" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="(min-width:960px) 62vw, 100vw" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 82'%3E%3Cpath d='M33 0h61L61 82H0z'/%3E%3Cpath fill='%23404040' d='M99 0h61l-33 82H66z'/%3E%3Cpath fill='%23BFBFBF' d='M165 0h35v0l-33 82h-35z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--czern:#000;--grafit:#404040;--jasny:#BFBFBF;--blek:#0071CE;--blek-d:#005BA8;--ink:#0E1114;--txt:#22262B;--mut:#5A6169;--szary:#F1F3F5;--linia:#DCE0E5;--w:1240px;--skos:22deg}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 17px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;color:var(--txt);background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:600;line-height:1.12;color:var(--ink);margin:0}
+h2{font-size:clamp(30px,3.2vw,46px);letter-spacing:-.01em}
+h3{font-size:22px}
+p{margin:0}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+/* przycisk = pas z logo: ścięte boki pod kątem skosu */
+.btn{--c:12px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;font:600 17px/1 Jost,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(var(--c) 0,100% 0,calc(100% - var(--c)) 100%,0 100%);transition:background .2s}
+.btn-blek{background:var(--blek);color:#fff}
+.btn{white-space:nowrap}
+.ik-tel{display:none;width:18px;height:18px;flex:none}
+.btn-blek:hover{background:var(--blek-d)}
+.btn-bialy{background:#fff;color:var(--ink)}
+.btn-bialy:hover{background:#E4E8EC}
+.btn-ciemny{background:var(--ink);color:#fff}
+.btn-ciemny:hover{background:var(--grafit)}
+/* znak: trzy pasy */
+.pasy{display:inline-flex;gap:4px}
+.pasy i{width:16px;height:22px;transform:skewX(calc(var(--skos) * -1))}
+.pasy i:nth-child(1){background:var(--czern)}
+.pasy i:nth-child(2){background:var(--grafit)}
+.pasy i:nth-child(3){background:var(--jasny)}
+/* nagłówek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:62px;height:26px;flex:none}
+.logo b{display:block;font-size:25px;font-weight:600;letter-spacing:.02em;color:var(--ink);line-height:1}
+.logo small{display:block;font-size:11.5px;letter-spacing:.12em;color:var(--mut);margin-top:3px;line-height:1}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{text-decoration:none;font-size:16px;font-weight:500;color:var(--txt)}
+.menu a:hover{color:var(--blek)}
+.menu .tel{font-weight:600;color:var(--ink);display:flex;align-items:center;gap:8px}
+.menu .tel svg{width:18px;height:18px}
+.burger{display:none;width:46px;height:46px;border:0;background:none;padding:10px;cursor:pointer}
+.burger span{display:block;height:3px;background:var(--ink);margin:6px 0;transform:skewX(calc(var(--skos) * -1))}
+/* pierwszy ekran */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero-foto{position:absolute;top:0;right:0;bottom:0;width:62%}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero-panel{position:absolute;top:0;bottom:0;left:0;width:44%;background:var(--ink);transform-origin:0 100%;transform:skewX(calc(var(--skos) * -1))}
+.hero-pas{position:absolute;top:0;bottom:0;width:30px;transform-origin:0 100%;transform:skewX(calc(var(--skos) * -1))}
+.hero-pas.p2{left:calc(44% + 8px);background:var(--grafit)}
+.hero-pas.p3{left:calc(44% + 46px);background:var(--jasny)}
+.hero-tresc{position:relative;z-index:2;min-height:min(calc(100svh - 72px),1060px);display:flex;align-items:center}
+.hero-tresc .wrap{width:100%}
+.hero-txt{max-width:540px;padding:64px 0}
+.hero h1{color:#fff;font-size:clamp(38px,3.7vw,62px);letter-spacing:-.015em}
+.hero .lead{margin-top:22px;font-size:clamp(18px,1.3vw,21px);line-height:1.55;color:#C9CED4;max-width:500px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .gdzie{margin-top:26px;font-size:15px;color:#9AA1A9}
+/* sekcje */
+section{padding:clamp(64px,8vw,120px) 0}
+.szary{background:var(--szary)}
+.sek-glowa{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px}
+.sek-glowa p{max-width:560px;color:var(--mut);margin-top:16px;font-size:18px}
+.dwie{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.dwie .pasy{margin-bottom:22px}
+.tekst p{margin-top:18px;font-size:18px;color:var(--txt)}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linia)}
+.lista li{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--linia);font-size:18px}
+.lista li::before{content:"";flex:none;width:9px;height:16px;background:var(--blek);transform:skewX(calc(var(--skos) * -1));position:relative;top:2px}
+.lista b{font-weight:600;color:var(--ink)}
+.obietnica{margin-top:30px;padding:24px 28px;background:var(--ink);color:#fff;font-size:19px;line-height:1.5}
+.obietnica b{color:#fff}
+/* galeria efektów */
+.tor{--pad:max(24px,calc((100vw - var(--w))/2 + 24px));display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 8px;scroll-padding-inline:var(--pad);scrollbar-width:none;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor figure{margin:0;flex:none;width:clamp(250px,24vw,330px);scroll-snap-align:start}
+.tor img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#dde1e5;-webkit-user-drag:none;user-select:none}
+.tor figcaption{margin-top:12px;font-size:16px;color:var(--mut);line-height:1.4}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border:0;background:var(--ink);color:#fff;cursor:pointer;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.strzalki button:hover{background:var(--blek)}
+.strzalki svg{width:20px;height:20px}
+/* jak pracujemy */
+.kroki{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
+.krok .pas{height:14px;transform:skewX(calc(var(--skos) * -1));margin:0 8px 28px 6px}
+.krok:nth-child(1) .pas{background:var(--czern)}
+.krok:nth-child(2) .pas{background:var(--grafit)}
+.krok:nth-child(3) .pas{background:var(--jasny)}
+.krok h3{margin-bottom:12px}
+.krok p{color:var(--mut)}
+.kroki-dop{margin-top:44px;font-size:18px;max-width:720px}
+/* urządzenia */
+.urz{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px}
+.karta{background:#fff;display:flex;flex-direction:column}
+.karta .fot{flex:1;display:flex;align-items:flex-end;justify-content:center;gap:8px;padding:28px 24px 0;min-height:300px}
+.karta .fot img{width:auto;height:auto;max-height:280px;object-fit:contain}
+.karta .opis{padding:24px 28px 30px;border-top:1px solid var(--linia)}
+.karta .opis p{color:var(--mut);margin-top:10px}
+.karta.dwa .fot img{max-height:240px;max-width:48%}
+/* kontakt */
+.kontakt{background:var(--ink);color:#C9CED4}
+.kontakt h2{color:#fff}
+.kontakt .dwie{align-items:stretch}
+.kontakt .lead{margin-top:18px;font-size:19px;max-width:520px}
+.dane{margin-top:36px;display:grid;gap:22px}
+.dane a{text-decoration:none}
+.dane .tel-duzy{font-size:clamp(32px,3.4vw,46px);font-weight:600;color:#fff;line-height:1;display:inline-flex;align-items:center;gap:14px}
+.dane .tel-duzy:hover{color:#7FBFF2}
+.dane .wiersz{font-size:18px;line-height:1.5}
+.dane .wiersz b{display:block;color:#fff;font-weight:600}
+form{background:#fff;color:var(--txt);padding:clamp(26px,3vw,40px)}
+form h3{margin-bottom:20px}
+.pole{margin-bottom:16px}
+.pole label{display:block;font-size:15px;font-weight:500;margin-bottom:6px;color:var(--ink)}
+.pole input,.pole textarea{width:100%;font:400 17px/1.4 Jost,Arial,sans-serif;padding:13px 14px;border:1px solid #C3C9D0;background:#fff;color:var(--ink);border-radius:0}
+.pole input:focus,.pole textarea:focus{outline:2px solid var(--blek);outline-offset:-1px;border-color:var(--blek)}
+.pole textarea{min-height:110px;resize:vertical}
+.dwa-pola{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;margin-top:6px}
+.info{margin-top:14px;font-size:14.5px;color:var(--mut)}
+.komunikat{display:none;margin-top:14px;padding:12px 14px;background:var(--szary);font-size:15.5px}
+/* stopka */
+.stopka{padding:30px 0;border-top:1px solid var(--linia);font-size:15px;color:var(--mut)}
+.stopka .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px}
+.stopka .logo svg{width:44px;height:18px}
+.stopka .logo b{font-size:19px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* tablet i telefon */
+@media (max-width:1080px){
+ .menu{gap:22px}.menu .m-ukryj{display:none}
+ .urz{grid-template-columns:1fr 1fr}.urz .karta:first-child{grid-column:1/-1}
+}
+@media (max-width:959px){
+ html{scroll-padding-top:62px}
+ .top .wrap{height:62px}
+ .logo svg{width:52px;height:22px}.logo b{font-size:22px}.logo small{font-size:10.5px}
+ .burger{display:block}
+ .menu{position:fixed;top:62px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--linia);padding:8px 24px 22px;display:none}
+ .menu.otwarte{display:flex}
+ .menu a,.menu .m-ukryj{display:block;padding:15px 0;border-bottom:1px solid var(--linia);font-size:18px}
+ .menu .tel{border-bottom:0;margin-top:8px}
+ .hero-foto{position:relative;width:100%;height:clamp(170px,calc(100svh - 408px),470px)}
+ .hero-foto img{object-position:50% 70%}
+ .hero-panel{display:none}
+ .hero-pas{top:0;bottom:auto;height:clamp(170px,calc(100svh - 408px),470px);width:16px}
+ .hero-pas.p2{left:auto;right:58px}
+ .hero-pas.p3{left:auto;right:34px}
+ .hero-pas.p1{display:block;right:82px;background:var(--czern)}
+ .hero-tresc{min-height:0;display:block}
+ .hero-txt{max-width:none;padding:24px 0 26px}
+ .hero h1{font-size:clamp(28px,7.6vw,40px)}
+ .hero .lead{margin-top:12px;font-size:16.5px;line-height:1.5}
+ .hero .cta{margin-top:26px;gap:10px}
+ .hero .cta .btn{flex:1 1 140px;padding:0 16px;min-height:50px;font-size:16px}
+ .hero .gdzie{display:none}
+ .hero .nap{display:none}
+ .ik-tel{display:block}
+ .dwie,.kroki{grid-template-columns:1fr}
+ .sek-glowa{display:block}.strzalki{display:none}
+ .tor{gap:14px}
+ .tor figure{width:min(76vw,320px)}
+}
+@media (min-width:960px){.hero-pas.p1{display:none}}
+@media (max-width:620px){
+ .wrap{padding:0 18px}
+ .tor{--pad:18px}
+ .urz{grid-template-columns:1fr}
+ .karta .fot{min-height:0}
+ .karta .fot img{max-height:240px}
+ .dwa-pola{grid-template-columns:1fr}
+ .stopka .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+ .stopka .logo{grid-column:1/-1}
+}
+@media (max-width:400px){
+ .logo small{font-size:9.6px;letter-spacing:.06em}
+ .logo b{font-size:21px}
+ .logo{gap:10px}
+ .logo svg{width:46px;height:19px}
+}
+@media (max-width:380px){
+ .hero .lead{font-size:15.5px}
+ .hero-txt{padding:20px 0 22px}
+}
+@media (min-width:1800px){
+ :root{--w:1440px}
+ body{font-size:18px}
+ .hero-txt{max-width:640px}
+ .hero-foto{width:53%}
+ .hero-panel{width:49%}
+ .hero-pas.p2{left:calc(49% + 8px)}
+ .hero-pas.p3{left:calc(49% + 46px)}
+ .hero .lead{max-width:580px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="PUViC - strona główna">
+   <svg viewBox="0 0 200 82" aria-hidden="true"><path d="M33 0h61L61 82H0z"/><path fill="#404040" d="M99 0h61l-33 82H66z"/><path fill="#BFBFBF" d="M165 0h35l-33 82h-35z"/></svg>
+   <span><b>PUViC</b><small>PROFESJONALNE URZĄDZENIA ViC</small></span>
+  </a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu">
+   <a href="#doczyszczanie">Doczyszczanie</a>
+   <a href="#efekty">Efekty</a>
+   <a href="#jak">Jak pracujemy</a>
+   <a href="#urzadzenia">Urządzenia</a>
+   <a class="m-ukryj" href="#kontakt">Kontakt</a>
+   <a class="tel" href="tel:+48535883000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>535 883 000</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <div class="hero-foto">
+  <img src="img/hero-960.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="(min-width:960px) 62vw, 100vw" width="1280" height="1440" fetchpriority="high" alt="Niecka basenu w trakcie doczyszczania: z lewej szare płytki i ciemne fugi, z prawej posadzka po doczyszczeniu">
+ </div>
+ <div class="hero-panel" aria-hidden="true"></div>
+ <div class="hero-pas p1" aria-hidden="true"></div>
+ <div class="hero-pas p2" aria-hidden="true"></div>
+ <div class="hero-pas p3" aria-hidden="true"></div>
+ <div class="hero-tresc">
+  <div class="wrap">
+   <div class="hero-txt">
+    <h1>Doczyszczanie posadzek i&nbsp;basenów, które przywraca dawny&nbsp;blask</h1>
+    <p class="lead">Usuwamy zabrudzenia, które wydawały się nie do usunięcia, i zabezpieczamy posadzkę przed ponownym zabrudzeniem. Wizyta na obiekcie jest bezpłatna.</p>
+    <div class="cta">
+     <a class="btn btn-blek" href="tel:+48535883000"><svg class="ik-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="nap">Zadzwoń: </span>535 883 000</a>
+     <a class="btn btn-bialy" href="#kontakt">Umów wizytę</a>
+    </div>
+    <p class="gdzie">PUViC, Otmice koło Opola. Maszyny czyszczące, środki chemiczne i automaty vendingowe.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="doczyszczanie">
+ <div class="wrap dwie">
+  <div class="tekst">
+   <span class="pasy" aria-hidden="true"><i></i><i></i><i></i></span>
+   <h2>Od szarej fugi z powrotem do jasnej płytki</h2>
+   <p>Doczyszczamy posadzki tam, gdzie zwykłe mycie już nie pomaga: w basenach, szatniach i natryskach. Mamy technologie dopracowane przez lata i każdą dobieramy do konkretnej posadzki i rodzaju zabrudzenia.</p>
+   <p>Jeżeli posadzka nie jest uszkodzona mechanicznie, przywrócimy jej dawny blask. Po doczyszczeniu zabezpieczamy ją, żeby brud nie wracał tak szybko.</p>
+  </div>
+  <div>
+   <ul class="lista">
+    <li><span><b>Niecki basenów i przelewy</b> - zszarzałe płytki i ciemne fugi.</span></li>
+    <li><span><b>Szatnie i natryski</b> - płytki, które po latach mycia wyglądają na brudne.</span></li>
+    <li><span><b>Posadzki ceramiczne</b> - także płytki z wzorem i fakturą.</span></li>
+    <li><span><b>Zabezpieczenie po doczyszczeniu</b> - posadzka dłużej zostaje czysta.</span></li>
+   </ul>
+   <p class="obietnica">Najpierw przyjeżdżamy i pokazujemy efekt na Państwa posadzce. <b>Dopiero potem wycena.</b></p>
+  </div>
+ </div>
+</section>
+
+<section id="efekty" class="szary">
+ <div class="wrap sek-glowa">
+  <div>
+   <h2>Efekty widać na jednym zdjęciu</h2>
+   <p>Zdjęcia z naszych realizacji, robione w trakcie pracy: obok siebie fragment po doczyszczeniu i fragment, do którego jeszcze nie doszliśmy.</p>
+  </div>
+  <div class="strzalki">
+   <button type="button" data-kier="-1" aria-label="Poprzednie zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button>
+   <button type="button" data-kier="1" aria-label="Następne zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+ </div>
+ <div class="tor" tabindex="0" aria-label="Galeria efektów doczyszczania">
+  <figure><img src="img/g-przelew-400.webp" srcset="img/g-przelew-400.webp 400w, img/g-przelew-560.webp 560w, img/g-przelew-720.webp 720w" sizes="(min-width:960px) 330px, 76vw" width="720" height="900" loading="lazy" alt="Przelew przy niecce basenu w trakcie doczyszczania"><figcaption>Przelew i posadzka przy niecce basenu</figcaption></figure>
+  <figure><img src="img/g-szatnia-400.webp" srcset="img/g-szatnia-400.webp 400w, img/g-szatnia-560.webp 560w, img/g-szatnia-720.webp 720w" sizes="(min-width:960px) 330px, 76vw" width="720" height="900" loading="lazy" alt="Posadzka przy wejściu z pasem po doczyszczeniu"><figcaption>Posadzka przy wejściu, pas po doczyszczeniu</figcaption></figure>
+  <figure><img src="img/g-wzor-400.webp" srcset="img/g-wzor-400.webp 400w, img/g-wzor-560.webp 560w, img/g-wzor-720.webp 720w" sizes="(min-width:960px) 330px, 76vw" width="720" height="900" loading="lazy" alt="Płytki z wzorem w trakcie doczyszczania"><figcaption>Płytki z wzorem: różnica przed i po</figcaption></figure>
+  <figure><img src="img/g-naroznik-533.webp" srcset="img/g-naroznik-400.webp 400w, img/g-naroznik-533.webp 533w" sizes="(min-width:960px) 330px, 76vw" width="533" height="666" loading="lazy" alt="Narożnik posadzki z widoczną granicą doczyszczenia"><figcaption>Granica doczyszczenia przy ścianie</figcaption></figure>
+  <figure><img src="img/g-sciagaczka-539.webp" srcset="img/g-sciagaczka-400.webp 400w, img/g-sciagaczka-539.webp 539w" sizes="(min-width:960px) 330px, 76vw" width="539" height="674" loading="lazy" alt="Posadzka przy niebieskiej ścianie w trakcie doczyszczania"><figcaption>Posadzka przy ścianie z niebieskiej mozaiki</figcaption></figure>
+ </div>
+</section>
+
+<section id="jak">
+ <div class="wrap">
+  <div class="sek-glowa">
+   <div>
+    <h2>Najpierw efekt, potem wycena</h2>
+    <p>Trzy pasy z naszego znaku to trzy kroki: od ciemnej, zabrudzonej posadzki do jasnej i czystej.</p>
+   </div>
+  </div>
+  <div class="kroki">
+   <div class="krok"><div class="pas"></div><h3>Bezpłatna wizyta</h3><p>Przyjeżdżamy na obiekt i oglądamy posadzkę. Wizyta jest niezobowiązująca i nic Państwa nie kosztuje.</p></div>
+   <div class="krok"><div class="pas"></div><h3>Próba na posadzce</h3><p>Dobieramy technologię doczyszczania i pokazujemy efekt na fragmencie Państwa posadzki, zanim cokolwiek ustalimy.</p></div>
+   <div class="krok"><div class="pas"></div><h3>Wycena i termin</h3><p>Dopiero gdy widzą Państwo efekt, robimy wycenę i rozmawiamy o szczegółach.</p></div>
+  </div>
+  <p class="kroki-dop">Do każdego klienta podchodzimy indywidualnie, bo każda posadzka i każde zabrudzenie jest inne.</p>
+ </div>
+</section>
+
+<section id="urzadzenia" class="szary">
+ <div class="wrap">
+  <div class="sek-glowa">
+   <div>
+    <h2>Urządzenia i środki czystości</h2>
+    <p>PUViC to także profesjonalne urządzenia: maszyny do sprzątania dużych powierzchni, chemia do utrzymania czystości i automaty vendingowe.</p>
+   </div>
+  </div>
+  <div class="urz">
+   <div class="karta dwa">
+    <div class="fot"><img src="img/p-szorowarka.webp" width="440" height="474" loading="lazy" alt="Szorowarka prowadzona"><img src="img/p-szorowarka-jezdna.webp" width="489" height="478" loading="lazy" alt="Szorowarka z siedziskiem dla operatora"></div>
+    <div class="opis"><h3>Maszyny czyszczące</h3><p>Szorowarki prowadzone i jezdne oraz odkurzacze do sprzątania dużych powierzchni.</p></div>
+   </div>
+   <div class="karta">
+    <div class="fot"><img src="img/p-chemia.webp" width="280" height="333" loading="lazy" alt="Profesjonalne środki chemiczne w kanistrach i butelkach"></div>
+    <div class="opis"><h3>Środki chemiczne</h3><p>Profesjonalna chemia do codziennego sprzątania i do zadań specjalnych.</p></div>
+   </div>
+   <div class="karta">
+    <div class="fot"><img src="img/p-automat.webp" width="585" height="740" loading="lazy" alt="Automaty vendingowe z przekąskami i kawą"></div>
+    <div class="opis"><h3>Automaty vendingowe</h3><p>Automaty z kawą i automaty z przekąskami.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="kontakt" class="kontakt">
+ <div class="wrap dwie">
+  <div>
+      <h2>Umówmy bezpłatną wizytę na obiekcie</h2>
+   <p class="lead">Proszę zadzwonić albo zostawić numer. Przyjedziemy, pokażemy efekt na Państwa posadzce i przygotujemy wycenę.</p>
+   <div class="dane">
+    <a class="tel-duzy" href="tel:+48535883000">535 883 000</a>
+    <a class="wiersz" href="mailto:puvicmm@gmail.com"><b>E-mail</b>puvicmm@gmail.com</a>
+    <p class="wiersz"><b>PUViC Marcin Marcyniuk</b>ul. Kościuszki 68, 47-180 Otmice<br>NIP 754-28-68-922</p>
+   </div>
+  </div>
+  <form id="formularz" novalidate>
+   <h3>Zapytanie o doczyszczanie lub urządzenia</h3>
+   <div class="dwa-pola">
+    <div class="pole"><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" autocomplete="name"></div>
+    <div class="pole"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+   </div>
+   <div class="pole"><label for="f-obiekt">Obiekt i miejscowość</label><input id="f-obiekt" name="obiekt" placeholder="np. basen miejski, Opole"></div>
+   <div class="pole"><label for="f-wiad">Co trzeba doczyścić albo jakie urządzenie Państwa interesuje?</label><textarea id="f-wiad" name="wiad"></textarea></div>
+   <button class="btn btn-blek" type="submit">Wyślij zapytanie</button>
+   <p class="info">Oddzwonimy, żeby ustalić termin wizyty.</p>
+   <p class="komunikat" role="status">To podgląd strony: formularz zacznie wysyłać zapytania na docelowej stronie.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="PUViC"><svg viewBox="0 0 200 82" aria-hidden="true"><path d="M33 0h61L61 82H0z"/><path fill="#404040" d="M99 0h61l-33 82H66z"/><path fill="#BFBFBF" d="M165 0h35l-33 82h-35z"/></svg><span><b>PUViC</b></span></a>
+  <span>ul. Kościuszki 68, 47-180 Otmice<br><a href="tel:+48535883000">535 883 000</a></span>
+  <span>© 2026 PUViC</span>
+  <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=puvic.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+ </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
